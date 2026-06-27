@@ -1,0 +1,14 @@
+node_modules/
+*.docx
+add_page_numbers.py
+add_page_numbers2.py
+fix_page_numbers.py
+create_report.py
+create_report.js
+create_toc.js
+DATABASE FILE/
+final report.docx
+final report_with_footer.docx
+final_report_updated.docx
+major project front document final.docx
+"01 LOGIN DETAILS & PROJECT INFO.txt"
